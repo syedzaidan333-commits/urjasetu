@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UrjaSetu — Community Renewable Energy Portal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23f2a900'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header>
+    <a class="brand" href="#/home"><span class="sun-mark" aria-hidden="true"></span><span>Urja<b>Setu</b></span></a>
+    <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Main"></nav>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer>
+    <div><strong>UrjaSetu</strong> — a bridge from energy awareness to community action.</div>
+    <div class="muted">College project. Demo data is simulated; cost and subsidy figures are planning estimates.</div>
+  </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="tip" hidden></div>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
